@@ -9,8 +9,8 @@ Files:
 
 You have to authenticate before using POST/PUT/DELETE.
 Currently, there is only one user which is hard-coded:
-username: elad
-password: password
+- username: elad
+- password: password
 
 1.  Send a POST request to http://127.0.0.1:5000/auth with the above credentials in a JSON format.
 2.  Receive the access token from the server
