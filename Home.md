@@ -1,4 +1,9 @@
-Files:
+### Usage:
+
+* http://127.0.0.1/client/#  (# is client number) to view a specific client information
+* http://127.0.01/clients  to view a list of all clients
+
+### Files:
 
 * requirements.txt - required packages
 * restApp.py - launch app from here
@@ -7,7 +12,7 @@ Files:
 * auth.py - authentication functions
 * user.py - find user by username or id (for authentication purposes)
 
-You have to authenticate before using POST/PUT/DELETE.
+**You have to authenticate before using POST/PUT/DELETE.**
 Currently, there is only one user which is hard-coded:
 - username: elad
 - password: password
