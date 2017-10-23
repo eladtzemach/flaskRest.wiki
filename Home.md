@@ -1,7 +1,7 @@
 ### Usage:
 
-* http://127.0.0.1/client/#  (# is client number) to view a specific client information
-* http://127.0.01/clients  to view a list of all clients
+* http://127.0.0.1:5000/client/#  (# is client number) to view a specific client information
+* http://127.0.01:5000/clients  to view a list of all clients
 
 ### Files:
 
